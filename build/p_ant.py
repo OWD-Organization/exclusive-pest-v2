@@ -11,9 +11,9 @@ SPECIES = [
   dict(tag="Aggressive", tagmod=" card-tag--orange", h="Fire Ants", tone=" card--gold",
        body="Territorial and capable of delivering a painful sting. Valley colonies can number "
             "in the hundreds of thousands and spread rapidly."),
-  dict(tag="Structural", h="Carpenter Ants", tone="",
-       body="Unlike most ants, they tunnel through wood to build their nests, causing structural "
-            "damage over time. Often mistaken for termites."),
+  dict(tag="Desert nester", h="Harvester Ants", tone="",
+       body="Common in Arizona's desert landscapes, these large, seed-collecting ants create "
+            "distinct clearings around their nests and deliver a painful sting when disturbed."),
   dict(tag="Perimeter", h="Pavement Ants", tone=" card--sky",
        body="Typically found along driveways, sidewalks, and foundations. Less aggressive but "
             "highly invasive inside the home."),
@@ -21,8 +21,8 @@ SPECIES = [
        body="One of the most common home-invading ants in Arizona. They form massive "
             "supercolonies and are highly resistant to generic treatments."),
   dict(tag="Indoor trail", h="Odorous House Ants", tone=" card--gold",
-       body="Small, fast, and persistent. Emit a distinct odor when crushed. Often trail through "
-            "kitchens and bathrooms in large numbers."),
+       body="Small, persistent ants known for emitting a rotten coconut-like odor when crushed. "
+            "Often found trailing through kitchens and bathrooms in large numbers."),
   dict(h="Not sure which one?", tone=" card--cactus",
        body="We identify the species on-site before any product is applied. Identification "
             "drives the treatment plan.",
@@ -34,9 +34,10 @@ hero(
   kick="Ant Elimination &amp; Prevention",
   h1="Ant control in Phoenix, AZ. Targeted solutions for every species.",
   paras=[
-    "Ants are among the most persistent pests in the Phoenix Valley, and one of the most "
-    "mishandled. A generic spray may knock back the workers you see, but the colony behind "
-    "your walls keeps growing."],
+    "Ants are among the most persistent pests we encounter throughout the Phoenix Valley. "
+    "Effective ant control starts with identifying the species we're dealing with, "
+    "understanding its natural behaviors and selecting the appropriate products to target "
+    "the colony at its source."],
   cta_label="Get my ant control quote",
   plate="Species identified on-site before any product is applied",
   img="build-assets/service-scorpion.jpg",
@@ -60,11 +61,11 @@ f'''
     <div class="stack reveal" style="--s:1.35rem">
       <div>
         <span class="tag tag--orange">Our approach</span>
-        <h2 style="font-size:var(--step-3)">Why generic spraying makes ant problems worse</h2>
+        <h2 style="font-size:var(--step-3)">Why spraying can make ant problems worse</h2>
       </div>
       <div class="prose">
-        <p>Over-the-counter sprays kill the workers you see but signal danger to the colony,
-        causing it to split and relocate. One ant problem becomes several.</p>
+        <p>Certain ant species may respond to inappropriate treatments by splitting their colonies
+        and relocating, a behavior known as budding. One ant problem can quickly become another.</p>
         <p>Our process starts with inspection: species identification, trail mapping, entry point
         assessment, and conditions analysis. From there, we apply species-specific baits,
         perimeter barriers, and nest-directed products that eliminate the colony at the source.</p>
@@ -106,17 +107,17 @@ f'''
   "monsoon season. If you're seeing trails indoors, the colony has likely found a reliable food or "
   "water source nearby."),
  ("Why did spraying ant killer make things worse?",
-  "Over-the-counter sprays kill the workers you see but signal danger to the colony, causing it to "
-  "split and relocate, a process called budding. This can turn one ant problem into several. "
-  "Professional treatments use species-specific baits and nest-directed products that eliminate "
-  "the colony itself."),
+  "Certain ant species may respond to inappropriate treatments by splitting their colonies and "
+  "relocating, a process known as budding. Identifying the species we're dealing with allows us "
+  "to select the appropriate products and treatment methods to target the colony at its source."),
  ("How long does ant treatment take to work?",
   "Bait-based treatments typically work within 1 to 2 weeks as workers carry the product back to "
   "the colony. Perimeter and barrier treatments provide more immediate protection. We'll set "
   "expectations based on the specific species and infestation level at your property."),
- ("Are your ant treatments safe around food prep areas?",
-  "Yes. We use products appropriate for indoor use and will guide you on any precautions for "
-  "kitchens and food storage areas before and after treatment."),
+ ("Can you treat ants around kitchens and food preparation areas?",
+  "Absolutely. We carefully select products and treatment methods appropriate for these areas "
+  "and will guide you through any necessary preparation and precautions before and after "
+  "service."),
  ("Do you treat fire ant mounds in the yard?",
   "Yes, outdoor fire ant mounds are included in our property treatment. We address both interior "
   "trails and exterior colonies for complete coverage."),
