@@ -12,9 +12,11 @@ hero(
   kick="Arizona Bark Scorpion Specialists",
   h1="Scorpion control in Phoenix, AZ. Targeted treatment that lasts.",
   paras=[
-    "The Arizona bark scorpion is the most venomous scorpion in North America, and one of "
-    "the most common uninvited guests in Phoenix Valley homes. A generic pest spray won't "
-    "solve the problem."],
+    "The Arizona bark scorpion is the most venomous scorpion in North America and one of "
+    "the most common uninvited guests in Phoenix Valley homes. Our unique Multi-Barrier "
+    "approach incorporates targeted treatments using specifically selected products based on "
+    "scorpion biology, natural behaviors and environmental factors for fast, effective "
+    "scorpion control."],
   cta_label="Schedule my scorpion evaluation",
   plate="Most venomous scorpion in North America",
   img="build-assets/service-scorpion-stock.jpg",
@@ -53,8 +55,9 @@ f'''
    "Using targeted knowledge of bark scorpion biology, we build a plan specific to your "
    "property, addressing the scorpions present and the conditions attracting more."),
   ("Exclusion &amp; Treatment",
-   "We seal key entry points and treat your home's perimeter, block walls, and harborage "
-   "zones with products designed to disrupt scorpion biology, not just repel temporarily."),
+   "We identify potential entry points and provide recommendations for exclusion, while "
+   "incorporating our Multi-Barrier approach to target scorpions around your home's "
+   "structure, block walls and common harborage zones."),
   ("Follow-Up &amp; Monitoring",
    "Lasting scorpion control requires ongoing vigilance. We track treatment performance and "
    "adjust through every season to keep your home protected."),
@@ -89,10 +92,9 @@ f'''
   "elderly, or those with allergies), potentially serious reactions. Prompt professional "
   "treatment is strongly recommended if you find them inside your home."),
  ("Why do I keep finding scorpions even after spraying myself?",
-  "Scorpions have a unique biology that makes over-the-counter sprays largely ineffective. Their "
-  "metabolism is slow, they absorb little product through their exoskeleton, and they rarely come "
-  "into contact with treated surfaces long enough for a general spray to work. Effective scorpion "
-  "control requires targeted application methods and products specifically chosen for scorpion biology."),
+  "Effective scorpion control requires more than simply applying a product. Understanding where "
+  "scorpions hide, how they travel and how they interact with treated surfaces is essential when "
+  "selecting the right products and application methods for long-term control."),
  ("How long does scorpion treatment take to work?",
   "Most clients notice a significant reduction in scorpion activity within the first 2 to 4 weeks "
   "following an initial treatment. Complete elimination of an infestation typically requires "
