@@ -645,7 +645,7 @@ section{position:relative}
           padding-block:clamp(3.75rem,6.5vw,5.75rem) clamp(2.75rem,5vw,4.25rem)}
 .foot-top h2{font-size:var(--step-2);max-width:36ch;line-height:1.3}
 .foot-lic{
-  margin-top:1.6rem;display:inline-block;
+  margin-top:0;display:inline-block;
   border:var(--bd-hair);border-color:var(--c-cactus);border-radius:var(--r-pill);
   padding:0.5em 0.95em;color:var(--c-cactus);
   font-weight:900;font-size:var(--step--2);letter-spacing:var(--tr-label);text-transform:uppercase;
@@ -1243,6 +1243,8 @@ html:has(.olly-dialog[open]){overflow:hidden}
 .card--sky{background:var(--c-sky)}
 .card--cactus{background:var(--c-cactus)}
 .card--cactus p,.card--gold p{color:var(--fg)}
+.card-note{justify-self:end;margin:0.15rem 0 0;font-weight:800;font-size:var(--step--2);line-height:1.2;color:var(--fg-muted)}
+.card-note-ast{color:var(--c-orange-deep)}
 .card-tag{
   justify-self:start;
   font-weight:900;font-size:var(--step--2);
@@ -1271,6 +1273,8 @@ html:has(.olly-dialog[open]){overflow:hidden}
 
 /* ---- PHRASE PLATE: a one-liner the original uses as a closer ---- */
 /* sized to its text, not the full row: full width ran into the seam cactus */
+.slab-main{margin:0}
+.slab-sub{margin:0.55rem 0 0;font-family:var(--font-body);font-weight:800;font-size:var(--step-0);letter-spacing:0;line-height:1.3}
 .slab{
   width:fit-content;max-width:100%;
   margin-top:clamp(2rem,3.5vw,2.75rem);
@@ -1659,8 +1663,8 @@ if (location.hostname === 'exclusive-pest-staging.vercel.app') (function(k){
     <div class="hero-grid">
       <div class="stack reveal" style="--s:1.35rem">
         <p style="margin:0"><span class="hero-kick">Comprehensive Home Pest Protection</span></p>
-        <h1>General pest control in Phoenix, AZ. One plan for every pest.</h1>
-      <p class="prose" style="font-size:var(--step-1);line-height:1.5">The Phoenix Valley has a pest profile unlike anywhere else. Year-round warm temperatures, monsoon cycles, and desert proximity create ideal conditions for a wide range of insects, and no single pest exists in isolation.</p>
+        <h1>General Pest Control Across the Phoenix Valley.</h1>
+      <p class="prose" style="font-size:var(--step-1);line-height:1.5">Living in the Phoenix Valley comes with its own unique pest pressures. Our comprehensive pest control programs incorporate targeted treatments and preventative measures tailored to your property, providing year-round protection with your family and pets in mind.</p>
         <p class="hero-rating"><span class="stars" aria-hidden="true">★★★★★</span> 4.8 on Google</p>
         <div class="hero-actions">
           <a class="btn btn--lg" href="#contact" data-olly-open>Get my general pest control plan</a>
@@ -1696,7 +1700,7 @@ if (location.hostname === 'exclusive-pest-staging.vercel.app') (function(k){
     <div class="section-head reveal">
       <span class="tag">What we cover</span>
       <h2>Complete Valley pest coverage</h2>
-      <p class="prose" style="margin-top:1.25rem">Every common pest in the Phoenix Valley, handled under one custom plan.</p>
+      <p class="prose" style="margin-top:1.25rem">Comprehensive protection against Arizona's most common household pests, with specialized services available for those that require a more dedicated approach.</p>
     </div>
     <div class="cards cards--tight">
       <article class="card card--link card--gold reveal">
@@ -1711,11 +1715,11 @@ if (location.hostname === 'exclusive-pest-staging.vercel.app') (function(k){
       </article>
       <article class="card card--link reveal" style="--d:140ms">
         <h3><a class="card-link" href="#method">Spiders</a></h3>
-        <p>Black widow, brown recluse, common house spiders.</p>
+        <p>Black widow, wolf spider, common house spiders.</p>
       </article>
       <article class="card card--link reveal" style="--d:210ms">
         <h3><a class="card-link" href="/cockroaches">Cockroaches</a></h3>
-        <p>German, American, and Turkestan cockroaches.</p>
+        <p>American, Oriental, and Turkestan cockroaches.</p>
       </article>
       <article class="card card--link card--sky reveal" style="--d:280ms">
         <h3><a class="card-link" href="#method">Crickets</a></h3>
@@ -1732,21 +1736,27 @@ if (location.hostname === 'exclusive-pest-staging.vercel.app') (function(k){
       <article class="card card--link reveal" style="--d:490ms">
         <h3><a class="card-link" href="/mosquito-control">Mosquitoes</a></h3>
         <p>Breeding site treatment and adult population control.</p>
+        <p class="card-note"><span class="card-note-ast">*</span>Specialty service</p>
       </article>
       <article class="card card--link card--sky reveal" style="--d:560ms">
         <h3><a class="card-link" href="/rodent-control">Rodents</a></h3>
         <p>Rats, mice and gophers. Exclusion and removal.</p>
+        <p class="card-note"><span class="card-note-ast">*</span>Specialty service</p>
       </article>
       <article class="card card--link reveal" style="--d:630ms">
         <h3><a class="card-link" href="#method">Bees &amp; Wasps</a></h3>
         <p>Hive and nest removal, cavity treatment.</p>
+        <p class="card-note"><span class="card-note-ast">*</span>Specialty service</p>
       </article>
       <article class="card card--link card--sky reveal" style="--d:700ms">
         <h3><a class="card-link" href="#method">And more</a></h3>
         <p>If it's in the Phoenix Valley, we've treated it.</p>
       </article>
     </div>
-    <p class="slab reveal">Custom plans, not route schedules.</p>
+    <div class="slab reveal">
+      <p class="slab-main">Monthly pest protection starting at $60/mo.</p>
+      <p class="slab-sub">No contract required.</p>
+    </div>
   </div>
   <picture class="cactus cactus--seam">
     <source srcset="build-assets/cactus-mark2.webp" type="image/webp">
@@ -1760,7 +1770,7 @@ if (location.hostname === 'exclusive-pest-staging.vercel.app') (function(k){
     <div class="section-head reveal">
       <span class="tag tag--orange">Our method</span>
       <h2>Why Integrated Pest Management delivers better results</h2>
-      <p class="prose" style="margin-top:1.25rem">Generic pest control companies apply the same broad-spectrum spray to every home on the route. It suppresses surface activity temporarily, and does little else.</p>
+      <p class="prose" style="margin-top:1.25rem">Pest control is a process, not a singular event. Effective pest management requires an understanding of pest biology, natural behaviors and the unique environmental factors contributing to pest activity around your home.</p>
     </div>
     <p class="prose reveal" style="margin-top:1rem;font-weight:800;color:var(--fg)">Before any product is applied, we evaluate:</p>
     <ol class="steps">
@@ -1777,7 +1787,7 @@ if (location.hostname === 'exclusive-pest-staging.vercel.app') (function(k){
       <li class="step reveal" style="--d:140ms">
         <span class="step-num" aria-hidden="true">03</span>
         <h3>What's sustaining the infestation</h3>
-        <p>Conditions feeding the colony, not just surface symptoms.</p>
+        <p>Conditions feeding the pest population, not just surface symptoms.</p>
       </li>
       <li class="step reveal" style="--d:210ms">
         <span class="step-num" aria-hidden="true">04</span>
@@ -1793,22 +1803,22 @@ if (location.hostname === 'exclusive-pest-staging.vercel.app') (function(k){
   <div class="shell split">
     <div class="stack reveal" style="--s:1.35rem">
       <div>
-        <span class="tag tag--cactus">Safe for what matters</span>
-        <h2 style="font-size:var(--step-3)">Garden-safe and family-safe treatments</h2>
+        <span class="tag tag--cactus">Thoughtful Pest Protection</span>
+        <h2 style="font-size:var(--step-3)">Our Philosophy</h2>
       </div>
       <div class="prose">
-        <p>We believe thorough pest control and household safety are not in conflict. Every product
-        we apply is carefully selected to ensure it's safe for children, pets, and, where
-        applicable, your vegetable garden and landscaping.</p>
+        <p>We believe you can have exceptional pest control without compromising the things you
+        love about your home. From the products we use to how and where we use them, we're
+        always mindful of your family, pets, garden and the desert we share.</p>
         <p>We'll walk you through what's being used in your home, why it was chosen, and what to expect.</p>
       </div>
     </div>
     <div class="split-media reveal" style="--d:120ms">
       <div class="cards" style="margin-top:0;grid-template-columns:repeat(2,minmax(0,1fr))">
-      <article class="card"><h3>Child-safe</h3><p>Toys moved before treatment.</p></article>
-      <article class="card card--gold"><h3>Pet-safe</h3><p>Bowls removed before product is applied.</p></article>
-      <article class="card card--sky"><h3>Garden-safe</h3><p>Vegetable beds and landscaping protected.</p></article>
-      <article class="card"><h3>Wildlife-Conscious</h3><p>Raptor-conscious rodenticides only.</p></article>
+      <article class="card"><h3>Family-Friendly</h3><p>Consideration for children's toys and play areas.</p></article>
+      <article class="card card--gold"><h3>Pet-Friendly</h3><p>Thoughtful product selection, moving pet toys and bowls before treatment.</p></article>
+      <article class="card card--sky"><h3>Garden-Friendly</h3><p>Consideration for vegetable gardens and fruit trees.</p></article>
+      <article class="card"><h3>Wildlife-Conscious</h3><p>Mechanical traps and raptor-conscious rodenticides only when necessary.</p></article>
       </div>
     </div>
   </div>
@@ -1858,15 +1868,15 @@ if (location.hostname === 'exclusive-pest-staging.vercel.app') (function(k){
     <div class="faq reveal">
       <details>
         <summary>How is Exclusive Pest Solutions different from other pest control companies in Phoenix?</summary>
-        <div class="faq-a"><p>The core difference is our approach. Most pest control companies apply a standard spray on a fixed schedule regardless of what's actually happening at your property. We begin with a full evaluation, identify the specific pests and conditions present, and build a treatment plan around your home, not a templated route schedule.</p></div>
+        <div class="faq-a"><p>From the products we use to how we use them, every detail matters. With 13+ years of experience, our unique Multi-Barrier approach and a commitment to providing thorough service, we build a treatment plan around your property's specific needs. We believe great service and real results keep people around, not a contract.</p></div>
       </details>
       <details>
         <summary>How often do I need pest control service in the Phoenix Valley?</summary>
         <div class="faq-a"><p>Pest pressure in Arizona is year-round, though it shifts by season. Scorpion activity peaks in warmer months, cricket and mosquito populations spike during and after monsoon, and ant activity increases in spring. We'll recommend a service frequency based on your property's specific needs and pest history.</p></div>
       </details>
       <details>
-        <summary>Are your treatments safe for my children and pets?</summary>
-        <div class="faq-a"><p>Yes. Family and pet safety is a primary consideration in every product selection we make. We'll always provide pre- and post-treatment instructions and are happy to answer any questions about the products we use before we begin.</p></div>
+        <summary>How do you approach pest control around children and pets?</summary>
+        <div class="faq-a"><p>We carefully select our products and treatment methods with your family and pets in mind. We'll provide any necessary preparation instructions and precautions to follow before and after your service, and we're always happy to answer questions about the products we use.</p></div>
       </details>
       <details>
         <summary>Do you offer one-time treatments or only ongoing service?</summary>
@@ -1895,10 +1905,10 @@ if (location.hostname === 'exclusive-pest-staging.vercel.app') (function(k){
     <div class="stack reveal" style="--s:1.4rem">
       <div>
         <span class="tag tag--paper">Ready to start</span>
-        <h2>One plan. Every pest. Done right.</h2>
+        <h2>It's time to take your home back</h2>
       </div>
       <div class="prose" style="max-width:52ch">
-        <p>Every evaluation is on-site, no obligation, and tailored to the pest profile of your specific property. Maricopa and Pinal County.</p>
+        <p>Give us a call or shoot us a text. We'll get to know a little about your property, what's bugging you, and find a pest control plan that makes sense for you.</p>
       </div>
       <div class="hero-actions">
         <a class="btn btn--lg btn--paper" href="tel:+16026006746">Call (602) 600-6746</a>
@@ -1918,7 +1928,6 @@ if (location.hostname === 'exclusive-pest-staging.vercel.app') (function(k){
 <footer class="foot">
   <div class="shell foot-top">
     <div>
-      <h2>Phoenix Valley's premier pest control, built around your home, your family, and the desert we share.</h2>
       <span class="foot-lic">AZ Dept. of Agriculture License #10150</span>
     </div>
     <div>
@@ -1953,11 +1962,9 @@ if (location.hostname === 'exclusive-pest-staging.vercel.app') (function(k){
       <ul>
         <li><a href="/scorpion-control">Scorpion Control</a></li>
         <li><a href="/general-pest-control">General Pest Control</a></li>
-        <li><a href="/mosquito-control">Mosquito Control</a></li>
+        <li><a href="/mosquito-control">Eco-Friendly Mosquito Control</a></li>
         <li><a href="/rodent-control">Rodent Control</a></li>
         <li><a href="/ant-control">Ant Control</a></li>
-        <li><a href="/general-pest-control#safe">Garden-Friendly Treatments</a></li>
-        <li><a href="/general-pest-control#method">IPM Programs</a></li>
       </ul>
     </div>
     <div>

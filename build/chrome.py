@@ -163,7 +163,6 @@ FOOTER = f'''
 <footer class="foot">
   <div class="shell foot-top">
     <div>
-      <h2>Phoenix Valley's premier pest control, built around your home, your family, and the desert we share.</h2>
       <span class="foot-lic">AZ Dept. of Agriculture License #10150</span>
     </div>
     <div>
@@ -193,8 +192,6 @@ FOOTER = f'''
         <li><a href="scorpion-control.html">Scorpion Control</a></li>
         <li><a href="general-pest-control.html">General Pest Control</a></li>
         <li><a href="ant-control.html">Ant Control</a></li>
-        <li><a href="general-pest-control.html#safe">Garden-Friendly Treatments</a></li>
-        <li><a href="general-pest-control.html#method">IPM Programs</a></li>
       </ul>
     </div>
     <div>
