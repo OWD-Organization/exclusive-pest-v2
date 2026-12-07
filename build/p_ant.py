@@ -40,9 +40,9 @@ hero(
     "the colony at its source."],
   cta_label="Get my ant control quote",
   plate="Species identified on-site before any product is applied",
-  img="build-assets/service-scorpion.jpg",
-  alt="Bait stations staged on a Phoenix Valley driveway before a perimeter treatment.",
-  w=600, h=600)
+  img="build-assets/service-ant-mound.jpg",
+  alt="An ant mound of fine soil pushed up through decorative gravel in a Phoenix Valley yard.",
+  w=1000, h=1000)
 + C.ACTIONBAR +
 f'''
 <!-- ===================== SPECIES ===================== -->

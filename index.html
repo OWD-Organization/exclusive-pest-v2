@@ -318,7 +318,7 @@ section{position:relative}
   width:clamp(12rem,24vw,23rem);aspect-ratio:1;
   top:2rem;right:-2.5rem;
 }
-.dunes{display:block;width:100%;height:auto;margin-bottom:-1px}
+.dunes{display:block;width:100%;height:auto;margin-bottom:-1px;position:relative;z-index:1}
 /* ---- PROCESS: full-bleed portrait + stacked steps ---- */
 .proc{overflow:hidden}
 .proc-grid{
@@ -451,14 +451,31 @@ section{position:relative}
   padding:0.55em 1.1em;box-shadow:-4px 4px 0 var(--c-ink);
 }
 .hero-actions{display:flex;flex-wrap:wrap;gap:1.5rem 1.5rem;align-items:center}
+/* ---- HERO SCENE ----
+   Olly perched on the cactus is the logo mark with its wordmark cropped off,
+   so the site and the truck wrap carry the same artwork. Behind him the
+   Superstitions tuck in behind the dune band; clouds and birds fill the sky
+   between the headline and the sun. Mountains, clouds and birds are the
+   client's own SVGs. ---- */
 .hero-owl{
-  position:absolute;z-index:3;
-  right:clamp(1.5rem,36vw,41rem);
-  bottom:clamp(3.2rem,6.2vw,6.4rem);
-  width:clamp(7.8rem,15.6vw,13.8rem);height:auto;
-  filter:drop-shadow(-5px 5px 0 var(--c-ink));
-  will-change:translate, rotate;
+  position:absolute;z-index:3;display:block;
+  right:clamp(0.4rem,3.2vw,4.5rem);
+  bottom:clamp(2.5rem,5vw,5.2rem);
+  width:clamp(10rem,25vw,23rem);height:auto;
+  will-change:translate;
 }
+.hero-owl img{display:block;width:100%;height:auto}
+.hero-range{
+  position:absolute;z-index:0;left:0;pointer-events:none;
+  bottom:clamp(1.5rem,3.2vw,3.4rem);
+  width:clamp(19rem,50vw,46rem);height:auto;
+}
+.hero-cloud,.hero-bird{position:absolute;z-index:0;pointer-events:none;height:auto}
+/* the sun reaches ~23% in from the right, so the sky ornaments start past it */
+.hero-cloud--a{top:16%;right:34%;width:clamp(5rem,13vw,12rem)}
+.hero-cloud--b{top:25%;right:25%;width:clamp(4rem,10vw,9.5rem)}
+.hero-bird--a{top:35%;right:33%;width:clamp(1.4rem,2.6vw,2.4rem)}
+.hero-bird--b{top:31%;right:27.5%;width:clamp(1rem,1.9vw,1.75rem)}
 
 /* ---- SCROLL-DRIVEN: the owl lags and tilts as the hero scrolls past ----
    CSS where animation-timeline exists. Older Safari gets the same motion
@@ -470,17 +487,14 @@ section{position:relative}
       animation-timeline:scroll(root block);
       animation-range:0 90vh;
     }
+    /* the cactus is rooted in the sand, so it rises as the hero scrolls away
+       rather than tilting the way the free-standing owl used to */
     @keyframes owl-perch{
-      from{translate:0 0;rotate:0deg}
-      to  {translate:-1.6rem 3rem;rotate:-3.5deg}
+      from{translate:0 0}
+      to  {translate:0 -1.4rem}
     }
-    /* phones: drift up along the dune. A downward shift sank him behind the next band. */
     @media (max-width:48rem){
-      .hero-owl{animation-name:owl-bob;animation-range:0 65vh}
-    }
-    @keyframes owl-bob{
-      from{translate:0 0;rotate:0deg}
-      to  {translate:0 -1.15rem;rotate:-2deg}
+      .hero-owl{animation-range:0 65vh}
     }
   }
 }
@@ -509,6 +523,7 @@ section{position:relative}
 .svc-body{padding:clamp(1.1rem,2vw,1.5rem);display:grid;gap:0.6rem;align-content:start}
 .svc:nth-child(2){background:var(--c-gold-pale)}
 .svc:nth-child(3){background:var(--c-sky-2)}
+.svc:nth-child(4){background:var(--c-gold-pale)}
 .svc h3{font-size:var(--step-1)}
 .svc p{color:var(--fg-muted);font-size:var(--step--1);margin:0}
 .svc .btn-link{font-size:var(--step--1);justify-self:start;margin-top:0.4rem}
@@ -797,8 +812,12 @@ section{position:relative}
   /* a band of its own for the ornaments: without it the cactus sat right against the button */
   .hero .shell{padding-bottom:6.5rem}
   /* the gold ridge sits ~21% of the dune height from the bottom; 0.5rem rests them on it */
-  .hero-owl{width:5.6rem;right:1.25rem;bottom:1.3rem}
-  .cactus--hero{height:5.2rem;right:11.5rem;bottom:1.3rem}
+  .hero-owl{width:clamp(7rem,27vw,10.5rem);right:0.6rem;bottom:1.1rem}
+  .hero-range{width:min(62%,20rem);bottom:0.9rem}
+  /* one cloud and one bird on a phone: the mockup's sky, not the desktop's */
+  .hero-cloud--b,.hero-bird--b{display:none}
+  .hero-cloud--a{top:auto;bottom:3.4rem;right:28%;width:min(34%,9rem)}
+  .hero-bird--a{top:auto;bottom:5.4rem;right:52%;width:min(7%,1.7rem)}
   .truckband{padding-top:6.75rem} /* tall enough for the owl: it was clipped at 2.5rem */
   .truckband-owl{width:min(34%,8rem);right:1rem;bottom:0.5rem}
   .cactus--ridge{height:4.75rem;left:0.9rem;bottom:0.45rem}
@@ -811,7 +830,7 @@ section{position:relative}
   .brand img{max-height:1.35rem}
   .nav .btn.nav-call{padding:0.32em 0.42em;font-size:0.62rem;min-height:2.45rem;gap:0.28em}
   .nav-toggle{height:2.45rem;padding:0 0.4rem;font-size:0.6rem;gap:0.28rem}
-  .hero-owl{width:4.75rem;right:0.75rem;bottom:1.2rem}
+  .hero-owl{width:7rem;right:0.4rem;bottom:1rem}
   .truckband-owl{width:min(30%,7rem)}
 }
 
@@ -1330,6 +1349,10 @@ if (location.hostname === 'exclusive-pest-staging.vercel.app') (function(k){
     </g>
     <circle cx="100" cy="100" r="58" fill="#ffbf40" stroke="#2d1c10" stroke-width="5"/>
   </svg>
+  <img class="hero-cloud hero-cloud--a" src="build-assets/desert-cloud.svg" alt="" width="240" height="34" aria-hidden="true">
+  <img class="hero-cloud hero-cloud--b" src="build-assets/desert-cloud.svg" alt="" width="240" height="34" aria-hidden="true">
+  <img class="hero-bird hero-bird--a" src="build-assets/flying-bird.svg" alt="" width="100" height="42" aria-hidden="true">
+  <img class="hero-bird hero-bird--b" src="build-assets/flying-bird.svg" alt="" width="100" height="42" aria-hidden="true">
   <div class="shell">
     <div class="stack reveal" style="--s:1.5rem">
       <p style="margin:0"><span class="hero-kick">A better approach to pest control</span></p>
@@ -1341,14 +1364,10 @@ if (location.hostname === 'exclusive-pest-staging.vercel.app') (function(k){
       </div>
     </div>
   </div>
-  <img class="hero-owl" src="build-assets/owl-mark.png" alt="" width="448" height="425" aria-hidden="true">
-  <picture class="cactus cactus--hero">
-    <source srcset="build-assets/cactus-mark2.webp" type="image/webp">
-    <img src="build-assets/cactus-mark2.png" alt="" width="520" height="737" loading="lazy" aria-hidden="true">
-  </picture>
-  <picture class="cactus cactus--hero-b">
-    <source srcset="build-assets/cactus-mark2.webp" type="image/webp">
-    <img src="build-assets/cactus-mark2.png" alt="" width="520" height="737" loading="lazy" aria-hidden="true">
+  <img class="hero-range" src="build-assets/superstition-mountains.svg" alt="" width="720" height="125" aria-hidden="true">
+  <picture class="hero-owl">
+    <source srcset="build-assets/olly-cactus.webp" type="image/webp">
+    <img src="build-assets/olly-cactus.png" alt="" width="900" height="641" aria-hidden="true">
   </picture>
   <svg class="dunes" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true">
     <path d="M0 84 C180 30 300 108 480 72 C660 36 760 100 960 62 C1140 28 1290 84 1440 56 V150 H0 Z" fill="#ffbf40"/>
@@ -1401,6 +1420,17 @@ if (location.hostname === 'exclusive-pest-staging.vercel.app') (function(k){
           <h3>Eco-Friendly Mosquito Control</h3>
           <p>Larvicide trap stations that cut Arizona mosquitoes off at the source.</p>
           <a class="btn-link" href="/mosquito-control">Learn more</a>
+        </div>
+      </article>
+      <article class="svc reveal" style="--d:240ms">
+        <picture>
+          <source srcset="build-assets/service-general.webp" type="image/webp">
+          <img src="build-assets/service-general.jpg" alt="Wire mesh exclusion fitted over a wall opening to keep rodents out." width="600" height="600" loading="lazy">
+        </picture>
+        <div class="svc-body">
+          <h3>Rodent Control</h3>
+          <p>Exclusion, trapping and raptor-conscious control, year-round.</p>
+          <a class="btn-link" href="/rodent-control">Learn more</a>
         </div>
       </article>
     </div>
@@ -1468,8 +1498,11 @@ if (location.hostname === 'exclusive-pest-staging.vercel.app') (function(k){
       <figure class="blk blk--gold" style="margin:0">
         <blockquote style="margin:0 0 1rem;font-size:var(--step-1);line-height:1.4;font-weight:500">"I believe great pest control comes down to the products we use, how we use them, and the pride we take in our work."</blockquote>
         <figcaption style="display:flex;gap:0.8rem;align-items:center;border-top:var(--bd-hair);padding-top:0.9rem">
-          <img src="build-assets/david-avatar.jpg" alt="David Kiser" width="48" height="48" loading="lazy" style="width:3rem;border:var(--bd-hair);border-radius:var(--r-pill)">
-          <span style="font-weight:900;font-size:var(--step--1);text-transform:uppercase;letter-spacing:0.04em">David Kiser, Founder, Licensed QA Applicator</span>
+          <picture>
+            <source srcset="build-assets/david-avatar-v2.webp" type="image/webp">
+            <img src="build-assets/david-avatar-v2.jpg" alt="David Kiser" width="288" height="288" loading="lazy" style="width:3rem;height:3rem;object-fit:cover;border:var(--bd-hair);border-radius:var(--r-pill)">
+          </picture>
+          <span style="font-weight:900;font-size:var(--step--1);text-transform:uppercase;letter-spacing:0.04em">David Kiser, Founder</span>
         </figcaption>
       </figure>
     </div>
@@ -1707,13 +1740,7 @@ if (location.hostname === 'exclusive-pest-staging.vercel.app') (function(k){
     ticking = false;
     var span = Math.max(window.innerHeight * (phone.matches ? 0.65 : 0.9), 1);
     var p = Math.max(0, Math.min(1, window.scrollY / span));
-    if (phone.matches){
-      owl.style.translate = '0 ' + (-1.15 * p).toFixed(3) + 'rem';
-      owl.style.rotate = (-2 * p).toFixed(2) + 'deg';
-    } else {
-      owl.style.translate = (-1.6 * p).toFixed(3) + 'rem ' + (3 * p).toFixed(3) + 'rem';
-      owl.style.rotate = (-3.5 * p).toFixed(2) + 'deg';
-    }
+    owl.style.translate = '0 ' + (-1.4 * p).toFixed(3) + 'rem';
   }
   function onScroll(){
     if (ticking) return;
