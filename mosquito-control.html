@@ -223,6 +223,19 @@ section{position:relative}
   width:100%;object-fit:cover;
   box-shadow:calc(var(--sh-x)*1.5) calc(var(--sh-y)*1.5) 0 var(--c-ink);
 }
+/* two photos in the frame the single photo used to fill: the 2-phase mosquito
+   programme, station on the left and patio repeller on the right. The frame
+   keeps its 4:3 box, so each half is a 2:3 portrait. */
+.shot--split{
+  display:grid;grid-template-columns:1fr 1fr;gap:3px;
+  background:var(--c-ink);
+  border:var(--bd-hard);border-radius:var(--r);overflow:hidden;
+  box-shadow:calc(var(--sh-x)*1.5) calc(var(--sh-y)*1.5) 0 var(--c-ink);
+}
+.shot--split img:not(.hero-owl){
+  border:0;border-radius:0;box-shadow:none;
+  display:block;width:100%;height:100%;aspect-ratio:2/3;object-fit:cover;
+}
 
 
 /* ---- HOUSE RULES: six scannable fragments, not three card stacks ---- */
@@ -1653,10 +1666,14 @@ if (location.hostname === 'exclusive-pest-v2.vercel.app') (function(k){
         </div>
       </div>
       <div class="stack reveal" style="--d:120ms;--s:1.25rem">
-        <div class="shot">
+        <div class="shot shot--split">
           <picture>
-            <source srcset="build-assets/service-mosquito.webp" type="image/webp">
-            <img src="build-assets/service-mosquito.jpg" alt="A mosquito larvicide station set on gravel in a Phoenix Valley desert garden." width="800" height="600" loading="lazy">
+            <source srcset="build-assets/service-mosquito-station.webp" type="image/webp">
+            <img src="build-assets/service-mosquito-station.jpg" alt="A mosquito breeding station set on a garden wall beside flowering shrubs." width="700" height="1050" loading="lazy">
+          </picture>
+          <picture>
+            <source srcset="build-assets/service-mosquito-repeller.webp" type="image/webp">
+            <img src="build-assets/service-mosquito-repeller.jpg" alt="A patio mosquito repeller device on a low wall beside an outdoor seating area." width="700" height="1050" loading="lazy">
           </picture>
         </div>
         <p style="margin:0"><span class="hero-plate">Targeted breeding site control &amp; DEET-free patio protection</span></p>
