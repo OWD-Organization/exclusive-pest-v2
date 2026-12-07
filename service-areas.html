@@ -1026,10 +1026,26 @@ section{position:relative}
   letter-spacing:var(--tr-label);text-transform:uppercase;
 }
 .map-open:hover{background:var(--c-gold-pale)}
+/* TEMPORARY. Google's zoom buttons stay visible in the embed but do nothing
+   now that taps no longer reach it, and we cannot hide them from outside a
+   cross-origin frame. This badge sits over them so the only control on the
+   map is one that works. Its size is tied to Google's own 29x60px widget at
+   12px/22px from the bottom-left corner, so it does not scale with the box:
+   if Google moves that widget this will sit wrong. Remove it with the
+   Leaflet map. */
+.map-stamp{
+  position:absolute;left:0.55rem;bottom:1.15rem;z-index:2;
+  width:2.6rem;height:4.6rem;
+  display:grid;place-items:center;
+  background:var(--c-paper);
+  border:var(--bd-hard);border-radius:var(--r-pill);
+  box-shadow:-4px 4px 0 var(--c-ink);
+}
+.map-stamp img{width:1.7rem;height:auto;display:block}
 .map-open:focus-visible{outline:3px solid var(--c-orange-deep);outline-offset:3px}
 .map-open svg{width:0.85em;height:0.85em;flex:none}
 @media (max-width:30rem){
-  .map-open{right:0.6rem;bottom:1.7rem;padding:0.45em 0.7em}
+  .map-open{right:0.6rem;bottom:2.75rem;padding:0.45em 0.7em}
 }
 .map-legend{
   display:flex;flex-wrap:wrap;gap:0.5rem 1.4rem;margin-top:1.35rem;
@@ -1656,6 +1672,9 @@ if (location.hostname === 'exclusive-pest-v2.vercel.app') (function(k){
         <figure class="area-map">
           <div class="map-window">
             <iframe class="map-frame" src="https://www.google.com/maps/d/embed?mid=1NHnYrMuNVvdVb16tq7_qO_AMH6fbrME&amp;ehbc=2D1C10" title="Google map of the Exclusive Pest Solutions service area, with a pin for each of the 21 communities." loading="lazy" tabindex="-1" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <span class="map-stamp" aria-hidden="true">
+              <img src="build-assets/owl-mark.png" alt="" width="448" height="425" loading="lazy">
+            </span>
             <a class="map-open" href="https://www.google.com/maps/d/viewer?mid=1NHnYrMuNVvdVb16tq7_qO_AMH6fbrME" target="_blank" rel="noopener noreferrer" aria-label="Open the full map in a new tab">
               Open the full map
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
