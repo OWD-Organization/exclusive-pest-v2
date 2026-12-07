@@ -56,6 +56,8 @@
 .card--sky{background:var(--c-sky)}
 .card--cactus{background:var(--c-cactus)}
 .card--cactus p,.card--gold p{color:var(--fg)}
+.card-note{justify-self:end;margin:0.15rem 0 0;font-weight:800;font-size:var(--step--2);line-height:1.2;color:var(--fg-muted)}
+.card-note-ast{color:var(--c-orange-deep)}
 .card-tag{
   justify-self:start;
   font-weight:900;font-size:var(--step--2);
@@ -70,6 +72,8 @@
 
 /* ---- PHRASE PLATE: a one-liner the original uses as a closer ---- */
 /* sized to its text, not the full row: full width ran into the seam cactus */
+.slab-main{margin:0}
+.slab-sub{margin:0.55rem 0 0;font-family:var(--font-body);font-weight:800;font-size:var(--step-0);letter-spacing:0;line-height:1.3}
 .slab{
   width:fit-content;max-width:100%;
   margin-top:clamp(2rem,3.5vw,2.75rem);

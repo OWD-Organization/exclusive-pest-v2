@@ -546,9 +546,10 @@ section{position:relative}
   border:var(--bd-hard);border-radius:var(--r);background:var(--c-paper);
   box-shadow:var(--sh-x) var(--sh-y) 0 var(--c-ink);
   padding:clamp(1.1rem,2vw,1.5rem);
-  display:flex;flex-wrap:wrap;gap:0.7rem 0.9rem;align-items:center;
+  display:grid;gap:clamp(0.9rem,1.8vw,1.25rem);justify-items:start;
 }
-.creds-lbl{font-family:var(--font-display);font-weight:400;font-size:var(--step-1);margin-right:auto}
+.creds-lbl{font-family:var(--font-display);font-weight:400;font-size:var(--step-1);margin-right:0}
+.creds-chips{display:flex;flex-wrap:wrap;gap:0.7rem 0.9rem;align-items:center}
 .cred{
   font-weight:900;font-size:var(--step--2);
   letter-spacing:var(--tr-label);text-transform:uppercase;
@@ -660,7 +661,7 @@ section{position:relative}
           padding-block:clamp(3.75rem,6.5vw,5.75rem) clamp(2.75rem,5vw,4.25rem)}
 .foot-top h2{font-size:var(--step-2);max-width:36ch;line-height:1.3}
 .foot-lic{
-  margin-top:1.6rem;display:inline-block;
+  margin-top:0;display:inline-block;
   border:var(--bd-hair);border-color:var(--c-cactus);border-radius:var(--r-pill);
   padding:0.5em 0.95em;color:var(--c-cactus);
   font-weight:900;font-size:var(--step--2);letter-spacing:var(--tr-label);text-transform:uppercase;
@@ -719,7 +720,6 @@ section{position:relative}
   :root{--sh-x:-4px;--sh-y:4px;--btn-sh-x:-4px;--btn-sh-y:4px;--bd-hard:2px solid var(--edge);
         --tr-label:0.10em}
   .hero h1{max-width:none}
-  .creds-lbl{margin-right:0;width:100%}
   .foot-grid{grid-template-columns:1fr;gap:2rem}
 
   /* --- header: from 4 rows down to 2 --- */
@@ -1626,13 +1626,15 @@ if (location.hostname === 'exclusive-pest-v2.vercel.app') (function(k){
       </article>
     </div>
     <div class="creds reveal">
-      <span class="creds-lbl">Certified, Licensed, and Accountable. Always.</span>
-      <span class="cred cred--gold">AZ Dept. of Ag #10150</span>
-      <span class="cred">Licensed &amp; Insured</span>
-      <span class="cred">IPM Certified</span>
-      <span class="cred cred--cactus">Pet &amp; Garden Friendly</span>
-      <span class="cred">Label-Compliant</span>
-      <span class="cred">Wildlife-Conscious</span>
+      <span class="creds-lbl">Licensed &amp; Accountable</span>
+      <div class="creds-chips">
+        <span class="cred cred--gold">AZ Dept. of Ag #10150</span>
+        <span class="cred">Licensed &amp; Insured</span>
+        <span class="cred">IPM Certified</span>
+        <span class="cred cred--cactus">Pet &amp; Garden Friendly</span>
+        <span class="cred">Label-Compliant</span>
+        <span class="cred">Wildlife-Conscious</span>
+      </div>
     </div>
   </div>
 </section>
@@ -1697,7 +1699,6 @@ if (location.hostname === 'exclusive-pest-v2.vercel.app') (function(k){
 <footer class="foot">
   <div class="shell foot-top">
     <div>
-      <h2>Phoenix Valley's premier pest control, built around your home, your family, and the desert we share.</h2>
       <span class="foot-lic">AZ Dept. of Agriculture License #10150</span>
     </div>
     <div>
@@ -1732,11 +1733,9 @@ if (location.hostname === 'exclusive-pest-v2.vercel.app') (function(k){
       <ul>
         <li><a href="/scorpion-control">Scorpion Control</a></li>
         <li><a href="/general-pest-control">General Pest Control</a></li>
-        <li><a href="/mosquito-control">Mosquito Control</a></li>
+        <li><a href="/mosquito-control">Eco-Friendly Mosquito Control</a></li>
         <li><a href="/rodent-control">Rodent Control</a></li>
-        <li><a href="/general-pest-control">Garden-Friendly Treatments</a></li>
         <li><a href="/general-pest-control">Wildlife-Conscious Solutions</a></li>
-        <li><a href="/general-pest-control">IPM Programs</a></li>
       </ul>
     </div>
     <div>

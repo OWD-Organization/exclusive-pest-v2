@@ -12,9 +12,9 @@ PESTS = [
        tag="Featured", tagmod=" card-tag--orange", tone=" card--gold"),
   dict(h="Ants",        body="Fire, carpenter, Argentine, odorous house ants.",
        tag="Featured", tagmod=" card-tag--orange", tone=" card--gold"),
-  dict(h="Spiders",     body="Black widow, brown recluse, common house spiders.",
+  dict(h="Spiders",     body="Black widow, wolf spider, common house spiders.",
        tone=""),
-  dict(h="Cockroaches", body="German, American, and Turkestan cockroaches.",
+  dict(h="Cockroaches", body="American, Oriental, and Turkestan cockroaches.",
        tone=""),
   dict(h="Crickets",    body="Perimeter and interior cricket management.", tone=" card--sky"),
   dict(h="Silverfish",  body="Targeted treatments for moisture-driven infestations.", tone=""),
@@ -27,11 +27,11 @@ PESTS = [
 body = (
 hero(
   kick="Comprehensive Home Pest Protection",
-  h1="General pest control in Phoenix, AZ. One plan for every pest.",
+  h1="General Pest Control Across the Phoenix Valley.",
   paras=[
-    "The Phoenix Valley has a pest profile unlike anywhere else. Year-round warm temperatures, "
-    "monsoon cycles, and desert proximity create ideal conditions for a wide range of insects, "
-    "and no single pest exists in isolation."],
+    "Living in the Phoenix Valley comes with its own unique pest pressures. Our comprehensive "
+    "pest control programs incorporate targeted treatments and preventative measures tailored "
+    "to your property, providing year-round protection with your family and pets in mind."],
   cta_label="Get my general pest control plan",
   plate="One custom treatment plan. Complete coverage. No shortcuts.",
   img="build-assets/service-general.jpg",
@@ -43,9 +43,13 @@ f'''
 <section class="band band--2 pad seam-host" id="coverage">
   <div class="shell">
 {head_block("What we cover", "Complete Valley pest coverage",
-  "Every common pest in the Phoenix Valley, handled under one custom plan.")}
+  "Comprehensive protection against Arizona's most common household pests, with specialized "
+  "services available for those that require a more dedicated approach.")}
 {cards(PESTS, tight=True)}
-    <p class="slab reveal">Custom plans, not route schedules.</p>
+    <div class="slab reveal">
+      <p class="slab-main">Monthly pest protection starting at $60/mo.</p>
+      <p class="slab-sub">No contract required.</p>
+    </div>
   </div>
 {C.cactus('seam')}</section>
 
@@ -53,8 +57,9 @@ f'''
 <section class="band pad" id="method">
   <div class="shell">
 {head_block("Our method", "Why Integrated Pest Management delivers better results",
-  "Generic pest control companies apply the same broad-spectrum spray to every home on the "
-  "route. It suppresses surface activity temporarily, and does little else.",
+  "Pest control is a process, not a singular event. Effective pest management requires an "
+  "understanding of pest biology, natural behaviors and the unique environmental factors "
+  "contributing to pest activity around your home.",
   tagmod=" tag--orange")}
     <p class="prose reveal" style="margin-top:1rem;font-weight:800;color:var(--fg)">Before any product is applied, we evaluate:</p>
 {steps([
@@ -75,22 +80,22 @@ f'''
   <div class="shell split">
     <div class="stack reveal" style="--s:1.35rem">
       <div>
-        <span class="tag tag--cactus">Safe for what matters</span>
-        <h2 style="font-size:var(--step-3)">Garden-safe and family-safe treatments</h2>
+        <span class="tag tag--cactus">Thoughtful Pest Protection</span>
+        <h2 style="font-size:var(--step-3)">Our Philosophy</h2>
       </div>
       <div class="prose">
-        <p>We believe thorough pest control and household safety are not in conflict. Every product
-        we apply is carefully selected to ensure it's safe for children, pets, and, where
-        applicable, your vegetable garden and landscaping.</p>
+        <p>We believe you can have exceptional pest control without compromising the things you
+        love about your home. From the products we use to how and where we use them, we're
+        always mindful of your family, pets, garden and the desert we share.</p>
         <p>We'll walk you through what's being used in your home, why it was chosen, and what to expect.</p>
       </div>
     </div>
     <div class="split-media reveal" style="--d:120ms">
       <div class="cards" style="margin-top:0;grid-template-columns:repeat(2,minmax(0,1fr))">
-      <article class="card"><h3>Child-safe</h3><p>Toys moved before treatment.</p></article>
-      <article class="card card--gold"><h3>Pet-safe</h3><p>Bowls removed before product is applied.</p></article>
-      <article class="card card--sky"><h3>Garden-safe</h3><p>Vegetable beds and landscaping protected.</p></article>
-      <article class="card"><h3>Wildlife-Conscious</h3><p>Raptor-conscious rodenticides only.</p></article>
+      <article class="card"><h3>Family-Friendly</h3><p>Consideration for children's toys and play areas.</p></article>
+      <article class="card card--gold"><h3>Pet-Friendly</h3><p>Thoughtful product selection, moving pet toys and bowls before treatment.</p></article>
+      <article class="card card--sky"><h3>Garden-Friendly</h3><p>Consideration for vegetable gardens and fruit trees.</p></article>
+      <article class="card"><h3>Wildlife-Conscious</h3><p>Mechanical traps and raptor-conscious rodenticides only when necessary.</p></article>
       </div>
     </div>
   </div>
@@ -113,19 +118,19 @@ f'''
   "Everything Phoenix Valley homeowners ask about general pest control.")}
 {faq([
  ("How is Exclusive Pest Solutions different from other pest control companies in Phoenix?",
-  "The core difference is our approach. Most pest control companies apply a standard spray on a "
-  "fixed schedule regardless of what's actually happening at your property. We begin with a full "
-  "evaluation, identify the specific pests and conditions present, and build a treatment plan "
-  "around your home, not a templated route schedule."),
+  "From the products we use to how we use them, every detail matters. With 13+ years of "
+  "experience, our unique Multi-Barrier approach and a commitment to providing thorough "
+  "service, we build a treatment plan around your property's specific needs. We believe great "
+  "service and real results keep people around, not a contract."),
  ("How often do I need pest control service in the Phoenix Valley?",
   "Pest pressure in Arizona is year-round, though it shifts by season. Scorpion activity peaks in "
   "warmer months, cricket and mosquito populations spike during and after monsoon, and ant "
   "activity increases in spring. We'll recommend a service frequency based on your property's "
   "specific needs and pest history."),
- ("Are your treatments safe for my children and pets?",
-  "Yes. Family and pet safety is a primary consideration in every product selection we make. "
-  "We'll always provide pre- and post-treatment instructions and are happy to answer any "
-  "questions about the products we use before we begin."),
+ ("How do you approach pest control around children and pets?",
+  "We carefully select our products and treatment methods with your family and pets in mind. "
+  "We'll provide any necessary preparation instructions and precautions to follow before and "
+  "after your service, and we're always happy to answer questions about the products we use."),
  ("Do you offer one-time treatments or only ongoing service?",
   "We offer both. Some pest problems, a single bee hive or a one-time cricket surge, are addressed "
   "effectively with a single treatment. Others, like scorpion or ant infestations, benefit from an "
@@ -147,9 +152,9 @@ f'''
   </picture>
 </section>
 '''
-+ C.cta("One plan. Every pest. Done right.",
-        "Every evaluation is on-site, no obligation, and tailored to the pest profile of your "
-        "specific property. Maricopa and Pinal County.")
++ C.cta("It's time to take your home back",
+        "Give us a call or shoot us a text. We'll get to know a little about your property, "
+        "what's bugging you, and find a pest control plan that makes sense for you.")
 )
 
 print(page("general-pest-control.html",
