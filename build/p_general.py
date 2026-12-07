@@ -10,7 +10,7 @@ CITIES = ["Phoenix","Scottsdale","Mesa","Chandler","Gilbert","Glendale","Peoria"
 PESTS = [
   dict(h="Scorpions",   body="Arizona bark scorpion elimination and prevention.",
        tag="Featured", tagmod=" card-tag--orange", tone=" card--gold"),
-  dict(h="Ants",        body="Fire, carpenter, Argentine, odorous house ants.",
+  dict(h="Ants",        body="Fire, Argentine, odorous house ants.",
        tag="Featured", tagmod=" card-tag--orange", tone=" card--gold"),
   dict(h="Spiders",     body="Black widow, wolf spider, common house spiders.",
        tone=""),

@@ -168,51 +168,58 @@ FOOTER = f'''
     <div>
       <h3>Valley Pest Alerts</h3>
       <p>Get seasonal tips for Phoenix Valley homes.</p>
-      <form class="foot-news" onsubmit="return false">
+      <form class="foot-news" method="post" data-endpoint="https://services.leadconnectorhq.com/hooks/KCmBOjUkZa5LiCujjaS1/webhook-trigger/FU3DYIr59YlaGC7tjqF1">
         <label for="nl" style="font-weight:900;font-size:var(--step--2);letter-spacing:var(--tr-label);text-transform:uppercase;color:var(--c-sky)">Email</label>
         <input id="nl" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+        <div class="olly-hp" aria-hidden="true">
+          <label for="nl-web">Website</label>
+          <input id="nl-web" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <p class="nl-error" role="alert" hidden></p>
         <button class="btn btn--gold" type="submit">Subscribe</button>
       </form>
+      <noscript><p>JavaScript is required to subscribe. Call {TELD}.</p></noscript>
     </div>
   </div>
   <div class="shell foot-grid">
     <div>
       <h3>Quick Links</h3>
       <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="index.html#services">Services</a></li>
-        <li><a href="index.html#process">Our Process</a></li>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/#services">Services</a></li>
+        <li><a href="/#process">Our Process</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
     <div>
       <h3>Our Services</h3>
       <ul>
-        <li><a href="scorpion-control.html">Scorpion Control</a></li>
-        <li><a href="general-pest-control.html">General Pest Control</a></li>
-        <li><a href="ant-control.html">Ant Control</a></li>
+        <li><a href="/scorpion-control">Scorpion Control</a></li>
+        <li><a href="/general-pest-control">General Pest Control</a></li>
+        <li><a href="/mosquito-control">Eco-Friendly Mosquito Control</a></li>
+        <li><a href="/rodent-control">Rodent Control</a></li>
+        <li><a href="/ant-control">Ant Control</a></li>
       </ul>
     </div>
     <div>
       <h3>Working Hours</h3>
       <ul>
-        <li>Monday to Saturday: 7:00 AM to 3:00 PM</li>
-        <li>Sunday: Emergency Service Available</li>
+        <li>Monday to Saturday: 7:00 AM to 5:00 PM</li>
       </ul>
     </div>
     <div>
       <h3>Contact</h3>
       <ul>
-        <li>Call Us, available 24/7<br><a href="tel:{TEL}">{TELD}</a></li>
+        <li>Call Us<br><a href="tel:{TEL}">{TELD}</a></li>
         <li>Email Us<br><a href="mailto:{MAIL}">{MAIL}</a></li>
       </ul>
     </div>
   </div>
   <div class="shell foot-legal">
     <span>© 2026 Exclusive Pest Solutions. All Rights Reserved.</span>
-    <span class="sep"><a href="privacy-policy.html">Privacy Policy</a></span>
-    <span><a href="terms-of-service.html">Terms of Service</a></span>
+    <span class="sep"><a href="/privacy-policy">Privacy Policy</a></span>
+    <span><a href="/terms-of-service">Terms of Service</a></span>
     <span>Made by <a href="https://outworkemdigital.com/" target="_blank" rel="noopener noreferrer">Outwork'em Digital</a></span>
   </div>
 </footer>
