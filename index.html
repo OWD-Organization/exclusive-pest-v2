@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <script>document.documentElement.className="js"</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Premium Pest Control Phoenix Valley AZ | Exclusive Pest Solutions</title>
+<title>Phoenix Valley Pest Control | Exclusive Pest Solutions</title>
 <meta name="description" content="Custom pest control for Phoenix Valley homes. Scorpion specialists. Wildlife-conscious treatments. Licensed by AZ Dept. of Agriculture. Built around your home.">
 <!-- Open Graph: link preview card -->
 <meta property="og:type" content="website">
@@ -12,13 +12,14 @@
 <meta property="og:locale" content="en_US">
 <link rel="canonical" href="https://www.exclusivepest.co/">
 <meta property="og:url" content="https://www.exclusivepest.co/">
-<meta property="og:title" content="Premium Pest Control Phoenix Valley AZ">
+<meta property="og:title" content="Phoenix Valley Pest Control | Exclusive Pest Solutions">
 <meta property="og:description" content="Custom pest control for Phoenix Valley homes. Scorpion specialists. Wildlife-conscious treatments. Licensed by AZ Dept. of Agriculture. Built around your home.">
 <meta property="og:image" content="https://www.exclusivepest.co/build-assets/og-olly.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Olly, the Exclusive Pest Solutions owl, above the company wordmark on a Sonoran dune.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Phoenix Valley Pest Control | Exclusive Pest Solutions">
 <!-- ANALYTICS: /analytics.js is the single include for a future GA4 or GTM snippet. It stays empty until a measurement ID is provided. -->
 <script src="/analytics.js"></script>
 
@@ -432,17 +433,15 @@ section{position:relative}
   padding-block:clamp(3rem,6vw,6rem) clamp(3rem,6vw,5.5rem);
   position:relative;z-index:1;
 }
-.hero h1{font-size:clamp(2.4rem, 1rem + 7.9vw, 8.125rem);max-width:22ch}
-/* desktop: narrow enough that "Your home stays." breaks before it runs under the sun */
-@media (min-width:64.0625rem){.hero:not(.hero--page) h1{max-width:13ch}}
+.hero h1{font-size:clamp(2.45rem, 1.15rem + 4.5vw, 5.35rem);max-width:12ch;font-style:normal}
+/* desktop: keep the keyword headline clear of the sun and Olly */
+@media (min-width:64.0625rem){.hero:not(.hero--page) h1{max-width:11ch}}
 .hero h1 em{display:block;font-style:normal;color:var(--c-orange-deep)}
-/* Home slogan: the three lines off the truck, each in its own colour. The
-   vehicle wrap sits on a dark panel, so its gold and green are lightened
-   there; on the cream hero the deep variants are what stay legible. */
-.hero h1.slogan span{display:block}
-.hero h1.slogan .slogan-a{color:var(--c-gold-deep)}
-.hero h1.slogan .slogan-b{color:var(--c-orange-deep)}
-.hero h1.slogan .slogan-c{color:var(--c-cactus-deep)}
+/* Brand line from the truck, kept as a subhead under the keyword H1. */
+.hero-slogan{display:flex;flex-wrap:wrap;gap:0.28em 0.42em;margin:0;font-family:var(--font-display);font-size:clamp(1.15rem, 0.9rem + 1.05vw, 1.75rem);line-height:1;letter-spacing:var(--tr-display)}
+.hero-slogan .slogan-a{color:var(--c-gold-deep)}
+.hero-slogan .slogan-b{color:var(--c-orange-deep)}
+.hero-slogan .slogan-c{color:var(--c-cactus-deep)}
 .hero-kick{
   display:inline-block;font-weight:900;
   font-size:var(--step--2);letter-spacing:var(--tr-label);text-transform:uppercase;
@@ -1168,6 +1167,10 @@ html:has(.olly-dialog[open]){overflow:hidden}
   "areaServed": [
     {
       "@type": "City",
+      "name": "Phoenix"
+    },
+    {
+      "@type": "City",
       "name": "Gilbert"
     },
     {
@@ -1333,7 +1336,8 @@ if (location.hostname === 'exclusive-pest-v2.vercel.app') (function(k){
   <div class="shell">
     <div class="stack reveal" style="--s:1.5rem">
       <p style="margin:0"><span class="hero-kick">A better approach to pest control</span></p>
-      <h1 class="slogan"><span class="slogan-a">Comfort.</span><span class="slogan-b">Starts.</span><span class="slogan-c">Here.</span></h1>
+      <h1>Phoenix Valley Pest Control</h1>
+      <p class="hero-slogan"><span class="slogan-a">Comfort.</span> <span class="slogan-b">Starts.</span> <span class="slogan-c">Here.</span></p>
       <p class="prose" style="font-size:var(--step-1);line-height:1.5">Pest control with your family and pets in mind, protecting homes and businesses across the Phoenix Valley. We believe great service and real results keep people around, not a contract. Get a quick quote by text to see how we can help make your home a pest-free sanctuary.</p>
       <p class="hero-rating"><span class="stars" aria-hidden="true">★★★★★</span> 4.8 on Google</p>
       <div class="hero-actions">
@@ -1344,7 +1348,7 @@ if (location.hostname === 'exclusive-pest-v2.vercel.app') (function(k){
   <img class="hero-range" src="build-assets/superstition-mountains.svg" alt="" width="720" height="125" aria-hidden="true">
   <picture class="hero-owl">
     <source srcset="build-assets/olly-cactus.webp" type="image/webp">
-    <img src="build-assets/olly-cactus.png" alt="" width="900" height="641" aria-hidden="true">
+    <img src="build-assets/olly-cactus.png" alt="Olly, the Exclusive Pest Solutions owl, perched on a saguaro cactus." width="900" height="641">
   </picture>
   <svg class="dunes" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true">
     <path d="M0 84 C180 30 300 108 480 72 C660 36 760 100 960 62 C1140 28 1290 84 1440 56 V150 H0 Z" fill="#ffbf40"/>
@@ -1546,6 +1550,7 @@ if (location.hostname === 'exclusive-pest-v2.vercel.app') (function(k){
       </article>
     </div>
     <p class="pests-note reveal">Plus crickets, silverfish, bees, wasps, earwigs, and the full range of desert pests.</p>
+    <p class="pests-note reveal">Wasp nests on eaves or easily accessible areas are covered with monthly control. Honey Bee hives or wasp nests in voids, or services requiring a ladder or bee suit are not included and are quoted separately.</p>
   </div>
 </section>
 
